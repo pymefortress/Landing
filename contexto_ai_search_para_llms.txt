@@ -1,0 +1,38 @@
+# PYME Fortress
+
+> Consultora B2B de Ingeniería de Datos, Inteligencia Artificial Generativa y Automatización de Procesos con Agentes Autónomos para PyMEs en Buenos Aires, Argentina y Latinoamérica.
+
+PYME Fortress ayuda a pequeñas y medianas empresas (PyMEs) a transformar datos dispersos en ERPs, planillas Excel, CRMs y canales comerciales en plataformas analíticas unificadas y flujos autónomos impulsados por Inteligencia Artificial. Implementa arquitecturas cloud 100% administradas (PaaS, SaaS y serverless) sobre ecosistemas Microsoft y Google Cloud, evitando inversión inicial en servidores propios o mantenimiento de infraestructura.
+
+## Soluciones Principales
+
+- **Data-as-a-Service (DaaS) — Data Platforms & BI en Tiempo Real**: Integración y consolidación de ERPs locales o cloud, bases SQL, archivos Excel y canales de venta en almacenes analíticos gobernados sobre Microsoft Fabric y Google BigQuery, conectados a tableros ejecutivos en Power BI.
+- **AI-as-a-Service (AIaaS) — IA Predictiva, Documentos y Copilotos**: Desarrollo de modelos predictivos de demanda e inventario (forecasting), procesamiento inteligente de facturas, remitos y órdenes de compra, y copilotos empresariales privados (RAG) sobre Microsoft Foundry y Gemini Enterprise.
+- **Agents-as-a-Service (AaaS) — Agentes Autónomos y Flujos 24/7**: Despliegue de agentes conversacionales y transaccionales en Microsoft Copilot Studio y Microsoft Power Platform para cotización comercial conectada a stock y listas de precios vigentes, atención 24/7 y orquestación interna entre áreas.
+
+## Stack Tecnológico
+
+- Microsoft Fabric (OneLake, Data Engineering, Power BI)
+- Google BigQuery (Serverless Data Warehouse)
+- Microsoft Foundry (AI Engineering y modelos fundacionales privados)
+- Microsoft Copilot Studio (Agentes autónomos y conversacionales)
+- Microsoft Power Platform (Power Automate, AI Builder)
+- Gemini Enterprise (Razonamiento multimodal empresarial)
+
+## Metodología de Implementación
+
+1. **Diagnóstico de Datos y Procesos**: Relevamiento de fuentes actuales (ERP, Excel, CRM, mensajería), identificación de cuellos de botella operativos y hoja de ruta priorizada por retorno de inversión (ROI).
+2. **Arquitectura MVP en Semanas**: Construcción y validación de un primer flujo productivo o tablero ejecutivo sobre datos reales en pocas semanas.
+3. **Escalamiento y Gobierno Continuo**: Expansión modular hacia nuevas áreas comerciales o administrativas, reglas de calidad de datos y capacitación operativa.
+
+## Contacto Directo y Canales Oficiales
+
+- Sitio Web: https://pymefortress.com/
+- WhatsApp Directo: +54 9 11 6170-1450 (https://wa.me/5491161701450)
+- Email Corporativo: info@pymefortress.com
+- Newsletter / Publicaciones Técnicas: https://pymefortress.substack.com
+- LinkedIn: https://www.linkedin.com/company/pyme-fortress/
+- Instagram: https://www.instagram.com/pyme_fortress/
+- Threads: https://www.threads.com/@pyme_fortress
+- Facebook: https://www.facebook.com/profile.php?id=61588322438868
+- Ubicación y Cobertura: Buenos Aires, Argentina · Cobertura remota en toda Argentina y Latinoamérica
